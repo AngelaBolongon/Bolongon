@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jules | Portfolio</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <style> 
+        html { scroll-behavior: smooth; } 
+        
+        /* Gidugang nako ni para ma-center ang text sa Projects ug Resume */
+        .center-content {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .center-content p {
+            margin-bottom: 20px;
+            color: #555; /* Pwede nimo usbon depende sa imong theme */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Jules</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li> <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Angela Jules Bolongon</span></h1>
+            <p>Software Developer</p>
+            <a href="#about" class="btn">Know Me</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="profile-img-container">
+                <img src="images/profile.jpg" alt="My Profile Picture" class="profile-img">
+            </div>
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>I am a graduating Computer Engineering student with a deep curiosity for web development. My journey is fueled by a desire to learn and a commitment to building functional, user-friendly applications. I am eager to apply my technical foundation in a professional setting where I can contribute value while continuously honing my skills.</p>
+                <br>
+                <p>Beyond coding, I bring a disciplined, engineering-oriented mindset to my work. I have a growing knowledge in HTML, CSS, and JavaScript, with a growing command of modern tools like Git and GitHub. More importantly, I pride myself on being adaptable—I view every error as a lesson and every project as an opportunity to find efficient solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="center-content">
+            <h2>My Work</h2>
+            <p>I've worked on various web development projects. Check out my source code and repositories on GitHub to see how I build things.</p>
+            
+            <a href="https://angelabolongon.github.io/chaiportfolio/" target="_blank" class="btn">View My GitHub Projects</a>
+        </div>
+    </section>
+
+    <section id="resume" class="certificates">
+        <div class="center-content">
+            <h2>Resume</h2>
+            <p>Want to know more about my qualifications? Download my CV to see my full background and certifications.</p>
+            
+            <a href="Angela-cv.pdf" download class="btn">Download CV</a>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Let's Connect</h2>
+        <p>Email me at: angelajulesbolongon7@gmail.com</p>
+        <div class="socials">
+            <a href="https://github.com/AngelaBolongon" target="_blank">GitHub</a>
+            <a href="https://www.facebook.com/share/16ykZgB5Kt/" target="_blank">Facebook</a>
+        </div>
+        <p class="copyright">© 2025 Angela. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
